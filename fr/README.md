@@ -2,7 +2,7 @@
 
 [English](../README.md) · Français
 
-Catalogue commun des plugins Stash de NewLouwa. Cette **préversion privée** ne dispose pas d’URL publique.
+Catalogue commun des plugins Stash de NewLouwa.
 
 | Plugin | Catégorie | Fonction |
 | --- | --- | --- |
@@ -10,6 +10,16 @@ Catalogue commun des plugins Stash de NewLouwa. Cette **préversion privée** ne
 | [Stash Audio](https://github.com/NewLouwa/StashAudio) | Audio | MP3 et MP4 sans vidéo, pochettes et interprètes. |
 
 ## Installation
+
+1. Dans **Paramètres → Plugins → Plugins disponibles**, ajouter une source nommée **NewLouwa** avec le chemin local **newlouwa**. Utiliser cette URL.
+
+```text
+https://newlouwa.github.io/Stash-Plugins/index.yml
+```
+
+2. Installer le plugin souhaité puis actualiser le navigateur. Éviter les doublons avec les installations manuelles.
+
+### Option locale
 
 1. Cloner le dépôt sur la machine qui exécute Stash. Lancer `python catalog.py serve` avec Python 3.10 ou supérieur. Le serveur écoute uniquement sur la boucle locale et ne sert que l’index et les paquets vérifiés. Le laisser actif pour l’installation et les mises à jour.
 2. Dans **Paramètres → Plugins → Plugins disponibles**, ajouter la source `http://127.0.0.1:18081/index.yml` avec un chemin local distinct, par exemple `newlouwa`.
@@ -29,6 +39,6 @@ python -m unittest -v
 
 Utiliser la date UTC réelle. Ne jamais réutiliser une version pour des contenus différents. Vérifier et enregistrer ensemble le ZIP, `plugins.json` et `index.yml`. Pour revenir à une version antérieure, restaurer son entrée dans le registre et lancer `python catalog.py build`. Réinstaller cette version si nécessaire.
 
-Le contrôle automatisé fonctionne en lecture seule. L’import manuel vérifie une archive GitHub et son empreinte avant de créer une branche à relire. La fusion reste séparée. GitHub Pages et la distribution publique sont désactivés. Voir la [procédure de publication](RELEASING.md).
+Le contrôle automatisé fonctionne en lecture seule. L’import manuel vérifie une archive GitHub et son empreinte avant de créer une branche à relire. La fusion reste séparée. Voir la [procédure de publication](RELEASING.md).
 
 Les outils du catalogue utilisent la [licence MIT](../LICENSE). Chaque plugin conserve sa licence.

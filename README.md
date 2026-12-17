@@ -2,7 +2,7 @@
 
 English · [Français](fr/README.md)
 
-A single installation source for independent Stash plugins maintained by NewLouwa. This repository is a **private preview**. There is no public endpoint.
+A single installation source for independent Stash plugins maintained by NewLouwa.
 
 | Plugin | Category | Purpose |
 | --- | --- | --- |
@@ -10,6 +10,16 @@ A single installation source for independent Stash plugins maintained by NewLouw
 | [Stash Audio](https://github.com/NewLouwa/StashAudio) | Audio | Browse audio-only MP3 and MP4 scenes and manage cover art and performers. |
 
 ## Install
+
+1. In **Settings → Plugins → Available Plugins**, add a source named **NewLouwa** with the local path **newlouwa**. Use this URL.
+
+```text
+https://newlouwa.github.io/Stash-Plugins/index.yml
+```
+
+2. Install the desired plugin and refresh the browser. Avoid duplicating an existing manual installation.
+
+### Local mirror
 
 1. Clone this repository on the machine running Stash. Run `python catalog.py serve` with Python 3.10 or newer. The server binds only to loopback and serves the verified index and current packages. Leave it running while installing or updating.
 2. In **Settings → Plugins → Available Plugins**, add the source `http://127.0.0.1:18081/index.yml` with a distinct local path such as `newlouwa`.
@@ -29,6 +39,6 @@ python -m unittest -v
 
 Use the actual UTC release time. Never reuse a version for changed contents. Review and commit the ZIP, `plugins.json` and `index.yml` together. Restore a previous registry entry and run `python catalog.py build` to point back to a known archive. Reinstall that version if the client does not offer a downgrade.
 
-The validation workflow is read-only. The import workflow runs manually, verifies a versioned GitHub Release against the expected digest and opens a review branch. Merging is a separate decision. GitHub Pages and public distribution are not enabled. See [release checklist](RELEASING.md).
+The validation workflow is read-only. The import workflow runs manually, verifies a versioned GitHub Release against the expected digest and opens a review branch. Merging is a separate decision. See [release checklist](RELEASING.md).
 
 Catalog tooling uses the [MIT license](LICENSE). Each plugin retains its own license.
