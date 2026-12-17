@@ -1,0 +1,34 @@
+# Stash-Plugins
+
+English · [Français](fr/README.md)
+
+A single installation source for independent Stash plugins maintained by NewLouwa. This repository is a **private preview**. There is no public endpoint.
+
+| Plugin | Category | Purpose |
+| --- | --- | --- |
+| [Giffy](https://github.com/NewLouwa/Giffy) | GIFs | Browse GIFs and silent WebM clips, play slideshows and select items across pages. |
+| [Stash Audio](https://github.com/NewLouwa/StashAudio) | Audio | Browse audio-only MP3 and MP4 scenes and manage cover art and performers. |
+
+## Install
+
+1. Clone this repository on the machine running Stash. Run `python catalog.py serve` with Python 3.10 or newer. The server binds only to loopback and serves the verified index and current packages. Leave it running while installing or updating.
+2. In **Settings → Plugins → Available Plugins**, add the source `http://127.0.0.1:18081/index.yml` with a distinct local path such as `newlouwa`.
+3. Choose a plugin, click **Install** and refresh the browser. Manage updates and removal in **Installed Plugins**. Avoid installing a second copy of a plugin already installed manually.
+
+The URL is resolved by Stash. In Docker, run the server in the same network namespace as Stash or serve only `index.yml` and `packages/` on a trusted private web server accessible to Stash. Do not put access tokens in the URL. Restart the local server after catalog changes.
+
+## Maintain the source
+
+Each plugin owns its source code. The catalog stores reviewed ZIPs, the pinned registry and a generated Stash [source index](index.yml). The archive must contain one top-level plugin manifest named after the plugin ID. Use simple top-level name and semantic version fields. Review the contents and verify the maintainer's SHA-256 before import. No dependencies outside the Python standard library are required.
+
+```sh
+python catalog.py add /path/to/plugin-1.0.0.zip --date "2026-12-17 14:00:00"
+python catalog.py check
+python -m unittest -v
+```
+
+Use the actual UTC release time. Never reuse a version for changed contents. Review and commit the ZIP, `plugins.json` and `index.yml` together. Restore a previous registry entry and run `python catalog.py build` to point back to a known archive. Reinstall that version if the client does not offer a downgrade.
+
+The validation workflow is read-only. The import workflow runs manually, verifies a versioned GitHub Release against the expected digest and opens a review branch. Merging is a separate decision. GitHub Pages and public distribution are not enabled. See [release checklist](RELEASING.md).
+
+Catalog tooling uses the [MIT license](LICENSE). Each plugin retains its own license.

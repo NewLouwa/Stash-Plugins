@@ -1,0 +1,18 @@
+{
+  "giffy": {
+    "date": "2026-12-17 14:10:00",
+    "id": "giffy",
+    "name": "Giffy",
+    "path": "packages/giffy-1.0.0-rc.2.zip",
+    "sha256": "99f0c0d88cc31b04ff0471edbf8fae2b91163c47badf1e959fbfb435310d27e1",
+    "version": "1.0.0-rc.2"
+  },
+  "stash-audio": {
+    "date": "2026-12-17 14:00:00",
+    "id": "stash-audio",
+    "name": "Stash Audio",
+    "path": "packages/stash-audio-1.0.0.zip",
+    "sha256": "3307306e910d23af4d64184f818b5cf6c6ceb539b07bc50322b01f3b136ba3e3",
+    "version": "1.0.0"
+  }
+}
