@@ -7,6 +7,14 @@
     "sha256": "99f0c0d88cc31b04ff0471edbf8fae2b91163c47badf1e959fbfb435310d27e1",
     "version": "1.0.0-rc.2"
   },
+  "multitrack": {
+    "date": "2026-12-17 15:00:00",
+    "id": "multitrack",
+    "name": "BetterPlayer",
+    "path": "packages/multitrack-0.9.1.zip",
+    "sha256": "82eaf1de570041eb5393143eb141ea1f3a8f73d150f45d89c7a29b28021fb397",
+    "version": "0.9.1"
+  },
   "stash-audio": {
     "date": "2026-12-17 14:00:00",
     "id": "stash-audio",

@@ -6,6 +6,7 @@ A single installation source for independent Stash plugins maintained by NewLouw
 
 | Plugin | Category | Purpose |
 | --- | --- | --- |
+| [BetterPlayer](packages/multitrack-0.9.1.zip) | Video | Select audio tracks and subtitles, display MKV badges and filter the library. |
 | [Giffy](https://github.com/NewLouwa/Giffy) | GIFs | Browse GIFs and silent WebM clips, play slideshows and select items across pages. |
 | [Stash Audio](https://github.com/NewLouwa/StashAudio) | Audio | Browse audio-only MP3 and MP4 scenes and manage cover art and performers. |
 
