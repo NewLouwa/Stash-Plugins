@@ -1,11 +1,11 @@
 {
   "BetterTag": {
-    "date": "2026-12-20 22:31:59",
+    "date": "2026-12-20 22:55:13",
     "id": "BetterTag",
     "name": "Better Tag",
-    "path": "packages/BetterTag-0.4.0.zip",
-    "sha256": "9ff2b92c19b900899e8f67ecab893797e1d55eaccc61791c3841a462ba2c007a",
-    "version": "0.4.0"
+    "path": "packages/BetterTag-0.5.0.zip",
+    "sha256": "ca01e514286be7a935acdbf1c510757cb8ad80881c9432e41521a14d3829d3b4",
+    "version": "0.5.0"
   },
   "giffy": {
     "date": "2026-12-17 14:10:00",
