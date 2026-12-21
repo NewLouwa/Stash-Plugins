@@ -25,7 +25,7 @@ In Docker, install dependencies **inside the Stash container**. Use a derived im
 
 - **MEGA Import** uses Python, `mega.py`, Requests and PyCryptodome. See the [installation guide](https://github.com/NewLouwa/Mega_Import_Plugin/blob/main/INSTALL.md) for Tenacity compatibility.
 - **Source Watermark Detector** needs Tesseract with the relevant language packs, Pillow, pytesseract and Requests.
-- **Partial Duplicate Checker** uses FFmpeg, NumPy, Pillow and Requests. Check the bundled libraries against your platform and Python version.
+- **Partial Duplicate Checker** uses FFmpeg, FFprobe, Python, `requests`, Pillow and NumPy in the Stash container. Bundled NumPy targets only Alpine x86-64 with CPython 3.12. For Python 3.14, install compatible libraries in your image. [Scheduled cleanup](https://github.com/NewLouwa/PartialDupChecker/blob/main/HELP.md#scheduled-cleanup) is optional. Back up the database and its `.trash` registry before switching sources.
 - **BetterPlayer, Movies Toolkit and Photo Review** use Python for server features. Metadata services may require separate API keys.
 
 ## Catalog
@@ -38,6 +38,7 @@ In Docker, install dependencies **inside the Stash container**. Use a derived im
 | [Giffy](https://github.com/NewLouwa/Giffy) | GIFs | Browse GIFs and silent WebM clips, play slideshows and select items across pages. |
 | [Stash Audio](https://github.com/NewLouwa/StashAudio) | Audio | Browse audio-only MP3 and MP4 scenes and manage cover art and performers. |
 | [Movies Toolkit](https://github.com/NewLouwa/stash-movies-toolkit) | Films | Identify movies and match scenes. |
+| [Storage Bar](packages/storage-bar-0.5.0.zip) | Storage | See usage per volume in Settings and browse files by category. Requires Python 3.9 or later. |
 | [Partial Duplicate Checker](https://github.com/NewLouwa/PartialDupChecker) | Video | Compare clips and partial duplicates. |
 | [Source Watermark Detector](https://github.com/NewLouwa/SourceWatermarkDetector) | OCR | Identify studios from watermarks. |
 | [Photo Review](https://github.com/NewLouwa/StashPhotoReview) | Photos | Review images and galleries (beta). |

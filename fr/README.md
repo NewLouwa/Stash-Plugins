@@ -25,7 +25,7 @@ Dans Docker, les outils doivent être disponibles **dans le conteneur Stash**. P
 
 - **MEGA Import** utilise Python, `mega.py`, Requests et PyCryptodome. Suis le [guide du plugin](https://github.com/NewLouwa/Mega_Import_Plugin/blob/main/INSTALL.md) pour la compatibilité avec Tenacity.
 - **Source Watermark Detector** requiert Tesseract avec les langues utiles, Pillow, pytesseract et Requests.
-- **Partial Duplicate Checker** utilise FFmpeg, NumPy, Pillow et Requests. Vérifie la compatibilité des bibliothèques fournies avec ton système et ta version de Python.
+- **Partial Duplicate Checker** utilise FFmpeg, FFprobe, Python, `requests`, Pillow et NumPy dans le conteneur Stash. Le NumPy fourni cible uniquement Alpine x86-64 avec CPython 3.12. Avec Python 3.14, installez les bibliothèques compatibles dans votre image. La [purge planifiée](https://github.com/NewLouwa/PartialDupChecker/blob/main/fr/HELP.md#purge-planifiée) reste facultative. Avant de changer de source, sauvegarde la base et son registre `.trash`.
 - **BetterPlayer, Movies Toolkit et Photo Review** utilisent Python pour leurs fonctions serveur. Les services de métadonnées peuvent nécessiter leurs propres clés.
 
 ## Catalogue
@@ -38,6 +38,7 @@ Dans Docker, les outils doivent être disponibles **dans le conteneur Stash**. P
 | [Giffy](https://github.com/NewLouwa/Giffy) | GIFs | Galerie de GIF et de WebM sans piste audio, sélection et diaporama. |
 | [Stash Audio](https://github.com/NewLouwa/StashAudio) | Audio | MP3 et MP4 sans vidéo, pochettes et interprètes. |
 | [Movies Toolkit](https://github.com/NewLouwa/stash-movies-toolkit) | Films | Identifier les films et rapprocher les scènes. |
+| [Storage Bar](../packages/storage-bar-0.5.0.zip) | Stockage | Consulter l’espace occupé par volume dans les paramètres et explorer les fichiers par catégorie. Python 3.9 ou supérieur. |
 | [Partial Duplicate Checker](https://github.com/NewLouwa/PartialDupChecker) | Video | Comparer les extraits et doublons partiels. |
 | [Source Watermark Detector](https://github.com/NewLouwa/SourceWatermarkDetector) | OCR | Identifier les studios par filigrane. |
 | [Photo Review](https://github.com/NewLouwa/StashPhotoReview) | Photos | Trier les images et galeries (bêta). |

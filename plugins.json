@@ -94,5 +94,13 @@
     "path": "packages/stash_custom_links-1.1.0.zip",
     "sha256": "0935535886aaf70d38844fb62654f7736d044bfb87723632940c5760dfc2e7a8",
     "version": "1.1.0"
+  },
+  "storage-bar": {
+    "date": "2026-12-21 06:48:19",
+    "id": "storage-bar",
+    "name": "Storage Bar",
+    "path": "packages/storage-bar-0.5.0.zip",
+    "sha256": "0c4ae8a86e4daf1614f64ae8a897dc3622d54066bd407bcc45dad9b4235d86ac",
+    "version": "0.5.0"
   }
 }
