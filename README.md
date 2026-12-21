@@ -19,6 +19,13 @@ https://newlouwa.github.io/Stash-Plugins/index.yml
 
 If the source already exists, keep its local path. Avoid installing a second copy of a manual installation. Back up settings and plugin files before migrating.
 
+<details>
+<summary>Check the installed version and update controls</summary>
+
+![NewLouwa source and Giffy listed under Installed Plugins in an isolated Stash instance](assets/plugins.png)
+
+</details>
+
 ## Requirements
 
 In Docker, install dependencies **inside the Stash container**. Use a derived image to keep them across container updates.
