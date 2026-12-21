@@ -1,0 +1,44 @@
+name: Sync plugin sources
+on:
+  push:
+    branches: [main]
+    paths: ['sync.py', '.github/workflows/sync.yml']
+  schedule:
+    - cron: '23 */3 * * *'
+  workflow_dispatch:
+concurrency:
+  group: catalog-publish
+  cancel-in-progress: false
+permissions:
+  contents: write
+  pages: write
+jobs:
+  publish:
+    if: github.repository == 'NewLouwa/Stash-Plugins' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install PyYAML==6.0.2
+      - name: Validate public packages and publish changes
+        run: |
+          set -eu
+          python3 catalog.py check
+          python3 sync.py
+          python3 catalog.py check
+          python3 -m unittest -v
+          git add plugins.json index.yml packages/
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Sync published Stash plugins"
+            git push origin HEAD:main
+          fi
+      - name: Refresh branch-based Pages after automated commits
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          if ! curl -fsS https://newlouwa.github.io/Stash-Plugins/index.yml | cmp -s - index.yml; then
+            gh api -X POST repos/NewLouwa/Stash-Plugins/pages/builds
+          fi

@@ -26,9 +26,9 @@ def inspect(path):
                     or stat.S_ISLNK(item.external_attr >> 16)):
                 raise ValueError("Unsafe or duplicate archive entry")
             names.add(name.casefold())
-        if sum(x.file_size for x in z.infolist()) > 50_000_000 or z.testzip():
+        if sum(x.file_size for x in z.infolist()) > 70_000_000 or z.testzip():
             raise ValueError("Oversized or invalid archive")
-        manifests = [n for n in z.namelist() if re.fullmatch(ID + r"\.yml", n)]
+        manifests = [n for n in z.namelist() if re.fullmatch(r"(?:MoviesToolkit/MoviesToolkit|" + ID + r")\.yml", n)]
         if len(manifests) != 1:
             raise ValueError("Expected one root plugin manifest")
         manifest = manifests[0]
@@ -38,10 +38,11 @@ def inspect(path):
             if len(matches) != 1:
                 raise ValueError("Expected one " + key)
             return matches[0].strip().strip("'\"")
-        plugin = manifest[:-4]
+        plugin = Path(manifest).stem
         version = field("version")
         if not re.fullmatch(VERSION, version):
             raise ValueError("Invalid version")
+        # Legacy source branches version their builds with a UTC timestamp.
         return dict(id=plugin, name=field("name"), version=version,
                     path=f"packages/{plugin}-{version}.zip",
                     sha256=hashlib.sha256(path.read_bytes()).hexdigest())
@@ -58,6 +59,10 @@ def render(entries):
         if path.is_symlink() or path.resolve().parent != ROOT / "packages":
             raise ValueError("Package must be a local file")
         data = inspect(path)
+        if key in ("partial_dup_checker", "source_watermark_detector") and re.fullmatch(
+                re.escape(data["version"]) + r"-\d{8}-\d{6}", entry["version"]):
+            data["version"] = entry["version"]
+            data["path"] = entry["path"]
         if entry != dict(data, date=entry["date"]):
             raise ValueError("Package hash or metadata mismatch")
         datetime.datetime.strptime(entry["date"], "%Y-%m-%d %H:%M:%S")

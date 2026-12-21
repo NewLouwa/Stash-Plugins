@@ -10,6 +10,13 @@ A single installation source for independent Stash plugins maintained by NewLouw
 | [BetterPlayer](packages/multitrack-0.9.1.zip) | Video | Select audio tracks and subtitles, display MKV badges and filter the library. |
 | [Giffy](https://github.com/NewLouwa/Giffy) | GIFs | Browse GIFs and silent WebM clips, play slideshows and select items across pages. |
 | [Stash Audio](https://github.com/NewLouwa/StashAudio) | Audio | Browse audio-only MP3 and MP4 scenes and manage cover art and performers. |
+| [Movies Toolkit](https://github.com/NewLouwa/stash-movies-toolkit) | Films | Identify movies and match scenes. |
+| [Partial Duplicate Checker](https://github.com/NewLouwa/PartialDupChecker) | Video | Compare clips and partial duplicates. |
+| [Source Watermark Detector](https://github.com/NewLouwa/SourceWatermarkDetector) | OCR | Identify studios from watermarks. |
+| [Photo Review](https://github.com/NewLouwa/StashPhotoReview) | Photos | Review images and galleries (beta). |
+| [MEGA Import](https://github.com/NewLouwa/Mega_Import_Plugin) | Import | Import files from MEGA. Install Python dependencies first. |
+| [Hide Donate](https://github.com/NewLouwa/StashHideDonate) | UI | Hide the donation link. |
+| [Stash Custom Links](https://github.com/NewLouwa/StashCustomLinks) | UI | Add navigation shortcuts. |
 
 ## Install
 
@@ -31,7 +38,7 @@ The URL is resolved by Stash. In Docker, run the server in the same network name
 
 ## Maintain the source
 
-Each plugin owns its source code. The catalog stores reviewed ZIPs, the pinned registry and a generated Stash [source index](index.yml). The archive must contain one top-level plugin manifest named after the plugin ID. Use simple top-level name and semantic version fields. Review the contents and verify the maintainer's SHA-256 before import. No dependencies outside the Python standard library are required.
+Each plugin owns its source code. The catalog stores reviewed ZIPs, the pinned registry and a generated Stash [source index](index.yml). The archive must contain one plugin manifest (Movies Toolkit keeps its original nested folder) named after the plugin ID. Use simple top-level name and semantic version fields. Review the contents and verify the maintainer's SHA-256 before import. No dependencies outside the Python standard library are required.
 
 ```sh
 python catalog.py add /path/to/plugin-1.0.0.zip --date "2026-12-17 14:00:00"
@@ -41,6 +48,6 @@ python -m unittest -v
 
 Use the actual UTC release time. Never reuse a version for changed contents. Review and commit the ZIP, `plugins.json` and `index.yml` together. Restore a previous registry entry and run `python catalog.py build` to point back to a known archive. Reinstall that version if the client does not offer a downgrade.
 
-The validation workflow is read-only. The import workflow runs manually, verifies a versioned GitHub Release against the expected digest and opens a review branch. Merging is a separate decision. See [release checklist](RELEASING.md).
+The sync workflow checks published versions every three hours. Install updates from Stash when ready. See [release notes](RELEASING.md).
 
 Catalog tooling uses the [MIT license](LICENSE). Each plugin retains its own license.

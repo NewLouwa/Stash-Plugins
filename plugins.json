@@ -7,6 +7,22 @@
     "sha256": "1eaa1b02aed2e4c3bdfcfa6b809bc64e583502693397064c39193cddb9470e1c",
     "version": "0.8.0"
   },
+  "MoviesToolkit": {
+    "date": "2026-12-17 15:04:43",
+    "id": "MoviesToolkit",
+    "name": "Movies Toolkit",
+    "path": "packages/MoviesToolkit-2.0.0.zip",
+    "sha256": "ac43ed70b31a0ff65d94991843e3949e963a43753c7914da015c579322c3c4ff",
+    "version": "2.0.0"
+  },
+  "StashHideDonate": {
+    "date": "2026-12-21 01:35:50",
+    "id": "StashHideDonate",
+    "name": "Hide Donate",
+    "path": "packages/StashHideDonate-1.0.0.zip",
+    "sha256": "b62a96da0c0582270388765923ba32178ef3641f1c5d127595318ce45f67b20c",
+    "version": "1.0.0"
+  },
   "giffy": {
     "date": "2026-12-17 14:10:00",
     "id": "giffy",
@@ -14,6 +30,14 @@
     "path": "packages/giffy-1.0.0-rc.2.zip",
     "sha256": "99f0c0d88cc31b04ff0471edbf8fae2b91163c47badf1e959fbfb435310d27e1",
     "version": "1.0.0-rc.2"
+  },
+  "mega_import": {
+    "date": "2026-06-23 16:42:41",
+    "id": "mega_import",
+    "name": "MEGA Import",
+    "path": "packages/mega_import-1.6.1.zip",
+    "sha256": "d8683b6ccbcab67b25937dafe01012bf8d83aabca0c60512f21230906fe1f9cc",
+    "version": "1.6.1"
   },
   "multitrack": {
     "date": "2026-12-17 15:00:00",
@@ -23,12 +47,44 @@
     "sha256": "82eaf1de570041eb5393143eb141ea1f3a8f73d150f45d89c7a29b28021fb397",
     "version": "0.9.1"
   },
+  "partial_dup_checker": {
+    "date": "2026-12-18 18:49:03",
+    "id": "partial_dup_checker",
+    "name": "Partial Duplicate Checker",
+    "path": "packages/partial_dup_checker-0.18.1-20261218-184903.zip",
+    "sha256": "3a728b6a173ff71008e9d987c488dc0a451b2276d80244bc951d985a66bf598b",
+    "version": "0.18.1-20261218-184903"
+  },
+  "photo_review": {
+    "date": "2026-12-17 00:00:00",
+    "id": "photo_review",
+    "name": "Photo Review / Tri photo",
+    "path": "packages/photo_review-2.0.0-beta.1.zip",
+    "sha256": "2b749076c638f2e38f1f5ed02f50fabfc695cb0848b7a0d69616b0557d71216a",
+    "version": "2.0.0-beta.1"
+  },
+  "source_watermark_detector": {
+    "date": "2026-07-12 15:20:16",
+    "id": "source_watermark_detector",
+    "name": "Source Watermark Detector",
+    "path": "packages/source_watermark_detector-0.3.1-20260712-152016.zip",
+    "sha256": "3c6843570166450af2f9b208b56b2c151c8e05d021b702f839e5f50ccfcc13e5",
+    "version": "0.3.1-20260712-152016"
+  },
   "stash-audio": {
     "date": "2026-12-17 14:00:00",
     "id": "stash-audio",
     "name": "Stash Audio",
     "path": "packages/stash-audio-1.0.0.zip",
     "sha256": "3307306e910d23af4d64184f818b5cf6c6ceb539b07bc50322b01f3b136ba3e3",
+    "version": "1.0.0"
+  },
+  "stash_custom_links": {
+    "date": "2026-12-17 00:00:00",
+    "id": "stash_custom_links",
+    "name": "Stash Custom Links",
+    "path": "packages/stash_custom_links-1.0.0.zip",
+    "sha256": "cbaf47d4dd22b892aa974265b90910acb14c17f51d218ed3a43ce4823b4be363",
     "version": "1.0.0"
   }
 }

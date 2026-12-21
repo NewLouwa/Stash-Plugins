@@ -10,6 +10,13 @@ Catalogue commun des plugins Stash de NewLouwa.
 | [BetterPlayer](../packages/multitrack-0.9.1.zip) | Vidéo | Choisir les pistes audio et les sous-titres, afficher les badges MKV et filtrer la bibliothèque. |
 | [Giffy](https://github.com/NewLouwa/Giffy) | GIFs | Galerie de GIF et de WebM sans piste audio, sélection et diaporama. |
 | [Stash Audio](https://github.com/NewLouwa/StashAudio) | Audio | MP3 et MP4 sans vidéo, pochettes et interprètes. |
+| [Movies Toolkit](https://github.com/NewLouwa/stash-movies-toolkit) | Films | Identifier les films et rapprocher les scènes. |
+| [Partial Duplicate Checker](https://github.com/NewLouwa/PartialDupChecker) | Video | Comparer les extraits et doublons partiels. |
+| [Source Watermark Detector](https://github.com/NewLouwa/SourceWatermarkDetector) | OCR | Identifier les studios par filigrane. |
+| [Photo Review](https://github.com/NewLouwa/StashPhotoReview) | Photos | Trier les images et galeries (bêta). |
+| [MEGA Import](https://github.com/NewLouwa/Mega_Import_Plugin) | Import | Importer depuis MEGA. Installer les dépendances Python au préalable. |
+| [Hide Donate](https://github.com/NewLouwa/StashHideDonate) | UI | Masquer le lien de don. |
+| [Stash Custom Links](https://github.com/NewLouwa/StashCustomLinks) | UI | Ajouter des raccourcis de navigation. |
 
 ## Installation
 
@@ -41,6 +48,6 @@ python -m unittest -v
 
 Utiliser la date UTC réelle. Ne jamais réutiliser une version pour des contenus différents. Vérifier et enregistrer ensemble le ZIP, `plugins.json` et `index.yml`. Pour revenir à une version antérieure, restaurer son entrée dans le registre et lancer `python catalog.py build`. Réinstaller cette version si nécessaire.
 
-Le contrôle automatisé fonctionne en lecture seule. L’import manuel vérifie une archive GitHub et son empreinte avant de créer une branche à relire. La fusion reste séparée. Voir la [procédure de publication](RELEASING.md).
+La synchronisation vérifie les publications toutes les trois heures. Les mises à jour restent à installer dans Stash. Voir la [procédure](RELEASING.md).
 
 Les outils du catalogue utilisent la [licence MIT](../LICENSE). Chaque plugin conserve sa licence.
