@@ -1,0 +1,27 @@
+name: Test optional Docker dependencies
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'docker/**'
+      - '.github/workflows/docker-test.yml'
+      - 'packages/mega_import-*.zip'
+      - 'packages/source_watermark_detector-*.zip'
+      - 'packages/partial_dup_checker-*.zip'
+  schedule:
+    - cron: '12 6 * * 1'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 catalog.py check
+      - run: docker build -t stash-deps-test docker
+      - name: Test clients and synthetic images offline
+        run: docker run --rm --network none -v "$PWD:/catalog:ro" --entrypoint python stash-deps-test /catalog/docker/smoke.py /catalog

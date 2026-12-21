@@ -28,7 +28,24 @@ Si la source existe déjà, conserve son chemin. Ne réinstalle pas un plugin d�
 
 ## Prérequis
 
-Dans Docker, les outils doivent être disponibles **dans le conteneur Stash**. Privilégie une image dérivée pour les conserver lors des mises à jour.
+### Docker Alpine · option tout-en-un
+
+Pour **MEGA Import**, **Source Watermark Detector** et **Partial Duplicate Checker**, une même image fournit les dépendances. Les plugins restent installables et actualisables depuis la source NewLouwa.
+
+1. Télécharge le [dépôt](https://github.com/NewLouwa/Stash-Plugins/archive/refs/heads/main.zip), décompresse-le et lance cette commande depuis sa racine.
+
+```sh
+docker build -t stash-with-plugins:v0.32.1 docker
+```
+
+2. Sur un service Docker Compose utilisant déjà Stash officiel v0.32.1 Alpine, sauvegarde la configuration et la base. Remplace uniquement la valeur de `image` par `stash-with-plugins:v0.32.1`, garde tes volumes et recrée le service. Conserve la référence précédente pour revenir en arrière.
+3. Installe les plugins dans Stash. Connecte ton compte MEGA uniquement dans le plugin. L’OCR utilise les données anglaises de Tesseract.
+
+Testé sur Linux x86-64. Pour une autre version ou une image personnalisée, garde ton image de base et vérifie la compatibilité dans une instance isolée avant de changer de service. Le [Dockerfile](../docker/Dockerfile) accepte `--build-arg STASH_IMAGE=…` pour une base Alpine compatible. Reconstruis l’image en cas de changement de base ou de dépendances.
+
+### Sans cette image
+
+Installe les dépendances dans l’environnement qui exécute Stash.
 
 - **MEGA Import** utilise Python, `mega.py`, Requests et PyCryptodome. Suis le [guide du plugin](https://github.com/NewLouwa/Mega_Import_Plugin/blob/main/INSTALL.md) pour la compatibilité avec Tenacity.
 - **Source Watermark Detector** requiert Tesseract avec les langues utiles, Pillow, pytesseract et Requests.
