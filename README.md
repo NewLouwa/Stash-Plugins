@@ -56,7 +56,7 @@ If you want to try a release candidate, select **Giffy** alone. It requires no e
 | Plugin | Category | Purpose |
 | --- | --- | --- |
 | [Better Tag](https://github.com/NewLouwa/BetterTag) | Video | Edit scene tags, review duplicates and filter collections. |
-| [BetterPlayer (ZIP)](packages/multitrack-0.9.1.zip) | Video | Select audio tracks and subtitles, display MKV badges and filter the library. |
+| [BetterPlayer](https://github.com/NewLouwa/StashBetterPlayer) | Video | Select audio tracks and subtitles, display MKV badges and filter the library. |
 | [Stash Discovery](https://github.com/NewLouwa/StashDiscovery) | Video | Personalized recommendations, similar scenes and viewing recaps. |
 | [Giffy (RC)](https://github.com/NewLouwa/Giffy) | GIFs | Browse GIFs and silent WebM clips, play slideshows and select items across pages. |
 | [Stash Audio](https://github.com/NewLouwa/StashAudio) | Audio | Browse audio-only MP3 and MP4 scenes and manage cover art and performers. |

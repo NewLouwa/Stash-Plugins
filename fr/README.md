@@ -56,7 +56,7 @@ Si tu souhaites essayer une préversion, coche **Giffy** seul. Il fonctionne san
 | Plugin | Catégorie | Fonction |
 | --- | --- | --- |
 | [Better Tag](https://github.com/NewLouwa/BetterTag) | Vidéo | Modifier les tags des scènes, examiner les doublons et filtrer les collections. |
-| [BetterPlayer (ZIP)](../packages/multitrack-0.9.1.zip) | Vidéo | Choisir les pistes audio et les sous-titres, afficher les badges MKV et filtrer la bibliothèque. |
+| [BetterPlayer](https://github.com/NewLouwa/StashBetterPlayer) | Vidéo | Choisir les pistes audio et les sous-titres, afficher les badges MKV et filtrer la bibliothèque. |
 | [Stash Discovery](https://github.com/NewLouwa/StashDiscovery) | Vidéo | Recommandations personnalisées, scènes similaires et bilan de visionnage. |
 | [Giffy (RC)](https://github.com/NewLouwa/Giffy) | GIFs | Galerie de GIF et de WebM sans piste audio, sélection et diaporama. |
 | [Stash Audio](https://github.com/NewLouwa/StashAudio) | Audio | MP3 et MP4 sans vidéo, pochettes et interprètes. |

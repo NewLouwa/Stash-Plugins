@@ -48,12 +48,12 @@
     "version": "1.6.1"
   },
   "multitrack": {
-    "date": "2026-12-17 15:00:00",
+    "date": "2026-12-21 17:50:00",
     "id": "multitrack",
     "name": "BetterPlayer",
-    "path": "packages/multitrack-0.9.1.zip",
-    "sha256": "82eaf1de570041eb5393143eb141ea1f3a8f73d150f45d89c7a29b28021fb397",
-    "version": "0.9.1"
+    "path": "packages/multitrack-0.9.3.zip",
+    "sha256": "a9f966148901beb20fa81754d6aa72de4d68e84942dd72a7756a92e55691917c",
+    "version": "0.9.3"
   },
   "partial_dup_checker": {
     "date": "2026-12-21 11:38:43",
@@ -88,12 +88,12 @@
     "version": "1.1.0"
   },
   "stash-ember": {
-    "date": "2026-12-21 13:31:51",
+    "date": "2026-12-21 17:50:06",
     "id": "stash-ember",
     "name": "Stash Ember",
-    "path": "packages/stash-ember-0.7.2.zip",
-    "sha256": "f3f4ee089968e42e896231b85ed6639049edf80b2116fa3f3a100627524ae791",
-    "version": "0.7.2"
+    "path": "packages/stash-ember-0.7.3.zip",
+    "sha256": "b3f6cfdcca0c2e8e0c41985986ac80216fa766e6898e4780b86fa94bddcb7880",
+    "version": "0.7.3"
   },
   "stash_custom_links": {
     "date": "2026-12-21 07:36:00",
