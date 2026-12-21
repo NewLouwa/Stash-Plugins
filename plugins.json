@@ -16,12 +16,12 @@
     "version": "2.1.0"
   },
   "StashHideDonate": {
-    "date": "2026-12-21 01:35:50",
+    "date": "2026-12-21 16:52:54",
     "id": "StashHideDonate",
     "name": "Hide Donate",
-    "path": "packages/StashHideDonate-1.0.0.zip",
-    "sha256": "b62a96da0c0582270388765923ba32178ef3641f1c5d127595318ce45f67b20c",
-    "version": "1.0.0"
+    "path": "packages/StashHideDonate-1.0.1.zip",
+    "sha256": "f13606e3c87a0f113cb572ffa25351aba956e458eb68743c8854e020418c85b4",
+    "version": "1.0.1"
   },
   "discovery": {
     "date": "2026-12-21 11:52:20",
