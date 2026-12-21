@@ -8,6 +8,7 @@ Catalogue commun des plugins Stash de NewLouwa.
 | --- | --- | --- |
 | [Better Tag](https://github.com/NewLouwa/BetterTag) | Vidéo | Filtrer les scènes par taille et date d’ajout. |
 | [BetterPlayer](../packages/multitrack-0.9.1.zip) | Vidéo | Choisir les pistes audio et les sous-titres, afficher les badges MKV et filtrer la bibliothèque. |
+| [Stash Discovery](https://github.com/NewLouwa/StashDiscovery) | Vidéo | Recommandations personnalisées, scènes similaires et bilan de visionnage. |
 | [Giffy](https://github.com/NewLouwa/Giffy) | GIFs | Galerie de GIF et de WebM sans piste audio, sélection et diaporama. |
 | [Stash Audio](https://github.com/NewLouwa/StashAudio) | Audio | MP3 et MP4 sans vidéo, pochettes et interprètes. |
 | [Movies Toolkit](https://github.com/NewLouwa/stash-movies-toolkit) | Films | Identifier les films et rapprocher les scènes. |

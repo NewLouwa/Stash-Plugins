@@ -18,7 +18,7 @@ INDEXES = {
     "StashHideDonate": "StashHideDonate/main",
     "stash_custom_links": "StashCustomLinks/main/dist",
 }
-RELEASES = {"BetterTag": "BetterTag", "stash-audio": "StashAudio", "giffy": "Giffy"}
+RELEASES = {"discovery": "StashDiscovery", "BetterTag": "BetterTag", "stash-audio": "StashAudio", "giffy": "Giffy"}
 RAW = "https://raw.githubusercontent.com/NewLouwa/"
 API = "https://api.github.com/repos/NewLouwa/"
 
