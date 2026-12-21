@@ -4,6 +4,32 @@ English · [Français](fr/README.md)
 
 A single installation source for independent Stash plugins maintained by NewLouwa.
 
+## Install
+
+1. In **Settings → Plugins → Available Plugins**, add a source named **NewLouwa** with the local path **newlouwa**. Use this URL.
+
+```text
+https://newlouwa.github.io/Stash-Plugins/index.yml
+```
+
+2. Expand **NewLouwa**, select the plugins you want and click **Install**. Refresh the page.
+3. Under **Installed Plugins**, click **Check for updates**, select the versions you want and click **Update**. Check for beta and RC labels before confirming.
+
+![Selecting Better Tag in the Stash catalog](docs/catalog-en.png)
+
+If the source already exists, keep its local path. Avoid installing a second copy of a manual installation. Back up settings and plugin files before migrating.
+
+## Requirements
+
+In Docker, install dependencies **inside the Stash container**. Use a derived image to keep them across container updates.
+
+- **MEGA Import** uses Python, `mega.py`, Requests and PyCryptodome. See the [installation guide](https://github.com/NewLouwa/Mega_Import_Plugin/blob/main/INSTALL.md) for Tenacity compatibility.
+- **Source Watermark Detector** needs Tesseract with the relevant language packs, Pillow, pytesseract and Requests.
+- **Partial Duplicate Checker** uses FFmpeg, NumPy, Pillow and Requests. Check the bundled libraries against your platform and Python version.
+- **BetterPlayer, Movies Toolkit and Photo Review** use Python for server features. Metadata services may require separate API keys.
+
+## Catalog
+
 | Plugin | Category | Purpose |
 | --- | --- | --- |
 | [Better Tag](https://github.com/NewLouwa/BetterTag) | Video | Filter scenes by file size and date added. |
@@ -19,15 +45,9 @@ A single installation source for independent Stash plugins maintained by NewLouw
 | [Hide Donate](https://github.com/NewLouwa/StashHideDonate) | UI | Hide the donation link. |
 | [Stash Custom Links](https://github.com/NewLouwa/StashCustomLinks) | UI | Add navigation shortcuts. |
 
-## Install
+### Manual fallback
 
-1. In **Settings → Plugins → Available Plugins**, add a source named **NewLouwa** with the local path **newlouwa**. Use this URL.
-
-```text
-https://newlouwa.github.io/Stash-Plugins/index.yml
-```
-
-2. Install the desired plugin and refresh the browser. Avoid duplicating an existing manual installation.
+Find the plugin’s `path` in the [index](index.yml) and download that ZIP from [packages](packages). Verify its SHA-256, extract it to a dedicated folder under the Stash plugins directory and click **Reload plugins**. Update this copy manually.
 
 ### Local mirror
 

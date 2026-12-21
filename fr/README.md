@@ -4,6 +4,32 @@
 
 Catalogue commun des plugins Stash de NewLouwa.
 
+## Installation
+
+1. Dans **Paramètres → Plugins → Plugins disponibles**, ajouter une source nommée **NewLouwa** avec le chemin local **newlouwa**. Utiliser cette URL.
+
+```text
+https://newlouwa.github.io/Stash-Plugins/index.yml
+```
+
+2. Déplie **NewLouwa**, coche les plugins voulus et clique sur **Installer**. Actualise ensuite la page.
+3. Dans **Plugins installés**, recherche les mises à jour, sélectionne les versions souhaitées puis clique sur **Mettre à jour**. Vérifie les mentions bêta et RC avant de confirmer.
+
+![Sélection de Better Tag dans le catalogue Stash](../docs/catalog-fr.png)
+
+Si la source existe déjà, conserve son chemin. Ne réinstalle pas un plugin déjà présent manuellement. Sauvegarde ses réglages et ses fichiers avant toute migration.
+
+## Prérequis
+
+Dans Docker, les outils doivent être disponibles **dans le conteneur Stash**. Privilégie une image dérivée pour les conserver lors des mises à jour.
+
+- **MEGA Import** utilise Python, `mega.py`, Requests et PyCryptodome. Suis le [guide du plugin](https://github.com/NewLouwa/Mega_Import_Plugin/blob/main/INSTALL.md) pour la compatibilité avec Tenacity.
+- **Source Watermark Detector** requiert Tesseract avec les langues utiles, Pillow, pytesseract et Requests.
+- **Partial Duplicate Checker** utilise FFmpeg, NumPy, Pillow et Requests. Vérifie la compatibilité des bibliothèques fournies avec ton système et ta version de Python.
+- **BetterPlayer, Movies Toolkit et Photo Review** utilisent Python pour leurs fonctions serveur. Les services de métadonnées peuvent nécessiter leurs propres clés.
+
+## Catalogue
+
 | Plugin | Catégorie | Fonction |
 | --- | --- | --- |
 | [Better Tag](https://github.com/NewLouwa/BetterTag) | Vidéo | Filtrer les scènes par taille et date d’ajout. |
@@ -19,15 +45,9 @@ Catalogue commun des plugins Stash de NewLouwa.
 | [Hide Donate](https://github.com/NewLouwa/StashHideDonate) | UI | Masquer le lien de don. |
 | [Stash Custom Links](https://github.com/NewLouwa/StashCustomLinks) | UI | Ajouter des raccourcis de navigation. |
 
-## Installation
+### Installation manuelle de secours
 
-1. Dans **Paramètres → Plugins → Plugins disponibles**, ajouter une source nommée **NewLouwa** avec le chemin local **newlouwa**. Utiliser cette URL.
-
-```text
-https://newlouwa.github.io/Stash-Plugins/index.yml
-```
-
-2. Installer le plugin souhaité puis actualiser le navigateur. Éviter les doublons avec les installations manuelles.
+Dans [l’index](../index.yml), repère le champ `path` du plugin et télécharge le ZIP correspondant dans [packages](../packages). Vérifie son empreinte SHA-256, extrais le contenu dans un dossier dédié sous le répertoire des plugins de Stash puis clique sur **Recharger les plugins**. Les mises à jour de cette copie sont manuelles.
 
 ### Option locale
 
@@ -39,7 +59,7 @@ Stash doit lui-même accéder à cette URL. Sous Docker, exécuter le serveur da
 
 ## Ajouter un plugin
 
-Chaque plugin conserve son dépôt. Le catalogue contient les ZIP validés, le registre et [l’index généré](../index.yml). Le ZIP doit avoir à sa racine un seul manifeste nommé selon l’identifiant du plugin, avec un nom et une version sémantique simples. Examiner les fichiers et comparer l’empreinte SHA-256 avec celle du mainteneur avant import.
+Chaque plugin conserve son dépôt. Le catalogue contient les ZIP validés, le registre et [l’index généré](../index.yml). Le ZIP doit avoir un seul manifeste (dans un sous-dossier pour Movies Toolkit) nommé selon l’identifiant du plugin, avec un nom et une version sémantique simples. Examiner les fichiers et comparer l’empreinte SHA-256 avec celle du mainteneur avant import.
 
 ```sh
 python catalog.py add /chemin/plugin-1.0.0.zip --date "2026-12-17 14:00:00"
