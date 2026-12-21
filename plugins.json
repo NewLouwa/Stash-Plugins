@@ -80,12 +80,12 @@
     "version": "0.3.1-20260712-152016"
   },
   "stash-audio": {
-    "date": "2026-12-17 14:00:00",
+    "date": "2026-12-21 07:56:23",
     "id": "stash-audio",
     "name": "Stash Audio",
-    "path": "packages/stash-audio-1.0.0.zip",
-    "sha256": "3307306e910d23af4d64184f818b5cf6c6ceb539b07bc50322b01f3b136ba3e3",
-    "version": "1.0.0"
+    "path": "packages/stash-audio-1.1.0.zip",
+    "sha256": "fa68c6d343b8db2e80ac03888882eebb9b835ba84d4d84257067cf16451f55ed",
+    "version": "1.1.0"
   },
   "stash-ember": {
     "date": "2026-12-21 06:55:43",
