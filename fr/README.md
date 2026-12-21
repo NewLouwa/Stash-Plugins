@@ -68,6 +68,7 @@ Installe les dépendances dans l’environnement qui exécute Stash.
 | [Photo Review](https://github.com/NewLouwa/StashPhotoReview) | Photos | Trier les images et galeries (bêta). |
 | [MEGA Import](https://github.com/NewLouwa/Mega_Import_Plugin) | Import | Importer depuis MEGA. Installer les dépendances Python au préalable. |
 | [Hide Donate](https://github.com/NewLouwa/StashHideDonate) | UI | Masquer le lien de don. |
+| [Stash Ember](https://github.com/NewLouwa/StashEmber) | UI | Thème noir et orange, grille compacte et bannières de profils. Extensions facultatives. |
 | [Stash Custom Links](https://github.com/NewLouwa/StashCustomLinks) | UI | Ajouter des raccourcis de navigation. |
 
 <details>

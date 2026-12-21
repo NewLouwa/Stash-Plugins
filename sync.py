@@ -11,6 +11,7 @@ from pathlib import Path
 import catalog
 
 INDEXES = {
+    "stash-ember": "StashEmber/main",
     "MoviesToolkit": "stash-movies-toolkit/main",
     "partial_dup_checker": "PartialDupChecker/source",
     "source_watermark_detector": "SourceWatermarkDetector/source",

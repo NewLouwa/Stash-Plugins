@@ -68,6 +68,7 @@ Install dependencies in the environment running Stash.
 | [Photo Review](https://github.com/NewLouwa/StashPhotoReview) | Photos | Review images and galleries (beta). |
 | [MEGA Import](https://github.com/NewLouwa/Mega_Import_Plugin) | Import | Import files from MEGA. Install Python dependencies first. |
 | [Hide Donate](https://github.com/NewLouwa/StashHideDonate) | UI | Hide the donation link. |
+| [Stash Ember](https://github.com/NewLouwa/StashEmber) | UI | Black and orange theme with compact grid and profile banners. No required plugins. |
 | [Stash Custom Links](https://github.com/NewLouwa/StashCustomLinks) | UI | Add navigation shortcuts. |
 
 <details>
