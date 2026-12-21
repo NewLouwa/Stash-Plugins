@@ -24,12 +24,12 @@
     "version": "1.0.1"
   },
   "discovery": {
-    "date": "2026-12-21 11:52:20",
+    "date": "2026-12-21 20:07:38",
     "id": "discovery",
     "name": "Stash Discovery",
-    "path": "packages/discovery-0.9.8.zip",
-    "sha256": "b9e0c6e68e448ffac70685cf5484b2dacfad315c9cea319f3bbb5ac79c22f774",
-    "version": "0.9.8"
+    "path": "packages/discovery-0.9.9.zip",
+    "sha256": "1b3af28d5e72bda2c03fb99554d7234a1bff42268e83b997f971ad96af2e3fdb",
+    "version": "0.9.9"
   },
   "giffy": {
     "date": "2026-12-17 14:10:00",
