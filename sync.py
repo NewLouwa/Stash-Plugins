@@ -77,7 +77,10 @@ def mega():
             body = get(prefix + name, 5_000_000)
             if ext == "yml":
                 version = yaml.safe_load(body)["version"]
-            z.writestr(zipfile.ZipInfo(name), body)
+            info = zipfile.ZipInfo(name)
+            info.create_system = 0  # Reproduce the first archive on Linux and Windows.
+            info.external_attr = 0o600 << 16
+            z.writestr(info, body)
     return version, tip["commit"]["committer"]["date"][:19].replace("T", " "), data.getvalue()
 
 
