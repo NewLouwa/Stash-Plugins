@@ -70,6 +70,15 @@ Installe les dépendances dans l’environnement qui exécute Stash.
 | [Hide Donate](https://github.com/NewLouwa/StashHideDonate) | UI | Masquer le lien de don. |
 | [Stash Custom Links](https://github.com/NewLouwa/StashCustomLinks) | UI | Ajouter des raccourcis de navigation. |
 
+<details>
+<summary>Voir le Wrapped animé de Stash Discovery</summary>
+
+Démonstration accélérée sur 24 scènes fictives dans un Stash Docker isolé.
+
+![Wrapped en français avec trois classements, temps de visionnage et évolution des goûts](https://raw.githubusercontent.com/NewLouwa/StashDiscovery/v0.8.0/docs/wrapped-fr.gif)
+
+</details>
+
 ### Installation manuelle de secours
 
 Dans [l’index](../index.yml), repère le champ `path` du plugin et télécharge le ZIP correspondant dans [packages](../packages). Vérifie son empreinte SHA-256, extrais le contenu dans un dossier dédié sous le répertoire des plugins de Stash puis clique sur **Recharger les plugins**. Les mises à jour de cette copie sont manuelles.

@@ -70,6 +70,15 @@ Install dependencies in the environment running Stash.
 | [Hide Donate](https://github.com/NewLouwa/StashHideDonate) | UI | Hide the donation link. |
 | [Stash Custom Links](https://github.com/NewLouwa/StashCustomLinks) | UI | Add navigation shortcuts. |
 
+<details>
+<summary>Watch the Stash Discovery Wrapped demo</summary>
+
+Accelerated demo using 24 fictional scenes in an isolated Stash Docker instance.
+
+![Wrapped showing three rankings, watch time and changes in preferences](https://raw.githubusercontent.com/NewLouwa/StashDiscovery/v0.8.0/docs/wrapped-en.gif)
+
+</details>
+
 ### Manual fallback
 
 Find the plugin’s `path` in the [index](index.yml) and download that ZIP from [packages](packages). Verify its SHA-256, extract it to a dedicated folder under the Stash plugins directory and click **Reload plugins**. Update this copy manually.
