@@ -1,30 +1,69 @@
-# Stash-Plugins
+# Plugins Stash de NewLouwa
 
 [English](../README.md) · Français
 
-Catalogue commun des plugins Stash de NewLouwa.
+Repère les extraits en double, change de piste audio ou organise tes tags. Ajoute une seule source indépendante à Stash, puis installe les outils de ton choix.
+
+[Catalogue](#catalogue) · [Installation](#installation) · [Prérequis](#prérequis) · [Dépannage](#dépannage) · [ZIP](#installation-manuelle-de-secours)
+
+![Better Tag installé au-dessus de la source NewLouwa ouverte sur Discovery, Giffy et Movies Toolkit](../docs/manager.png)
+
+*En haut, les plugins installés. En dessous, ouvre NewLouwa pour voir les autres outils disponibles.*
 
 ## Installation
 
-1. Dans **Paramètres → Plugins → Plugins disponibles**, ajouter une source nommée **NewLouwa** avec le chemin local **newlouwa**. Utiliser cette URL.
+Dans **Paramètres → Plugins → Plugins disponibles**, ajoute une source nommée **NewLouwa** avec le chemin local **newlouwa**. Colle cette URL.
 
 ```text
 https://newlouwa.github.io/Stash-Plugins/index.yml
 ```
 
-2. Déplie **NewLouwa**, coche les plugins voulus et clique sur **Installer**. Actualise ensuite la page.
-3. Dans **Plugins installés**, recherche les mises à jour, sélectionne les versions souhaitées puis clique sur **Mettre à jour**. Vérifie les mentions bêta et RC avant de confirmer.
+![Formulaire Add source avec le nom NewLouwa, l’URL de l’index et le chemin local](../docs/source.png)
 
-![Sélection de Better Tag dans le catalogue Stash](../docs/catalog-fr.png)
+*Clique sur Confirm. Si NewLouwa existe déjà, conserve le chemin actuel et saute cette étape.*
 
-Si la source existe déjà, conserve son chemin. Ne réinstalle pas un plugin déjà présent manuellement. Sauvegarde ses réglages et ses fichiers avant toute migration.
+### Essai avec Better Tag
 
-<details>
-<summary>Voir la version installée et les commandes de mise à jour</summary>
+1. Déplie **NewLouwa**, coche **Better Tag** et clique sur **Installer**.
+2. Actualise la page. Vérifie que **Better Tag** et sa version apparaissent dans les plugins installés.
+3. Consulte le [guide Better Tag](https://github.com/NewLouwa/BetterTag) pour examiner tes tags.
 
-![Source NewLouwa et Giffy dans la liste des plugins installés sur un Stash isolé](../assets/plugins.png)
+**Mises à jour** · Dans les plugins installés, recherche les mises à jour. Vérifie les mentions bêta et RC, coche les versions souhaitées et clique sur **Mettre à jour**.
 
-</details>
+![Liste des mises à jour vide avec Show all à côté du filtre](../docs/installed.png)
+
+*Aucune mise à jour disponible ? Clique sur Show all pour retrouver la liste complète.*
+
+Test sur une instance Docker vide de Stash 0.31.1 avec Better Tag 0.8.0. Ajout de la source, installation, rechargement et recherche de mises à jour réussis. Aucune version plus récente à appliquer. Vérifie la compatibilité de chaque projet.
+
+## Catalogue
+
+**Compare des extraits** avec Partial Duplicate Checker. **Associe films et scènes** avec Movies Toolkit. **Parcours les boucles vidéo** avec Giffy. Vérifie les prérequis ci-dessous pour les outils côté serveur.
+
+| Plugin | Catégorie | Fonction |
+| --- | --- | --- |
+| [Better Tag](https://github.com/NewLouwa/BetterTag) | Vidéo | Modifier les tags des scènes, examiner les doublons et filtrer les collections. |
+| [BetterPlayer (ZIP)](../packages/multitrack-0.9.1.zip) | Vidéo | Choisir les pistes audio et les sous-titres, afficher les badges MKV et filtrer la bibliothèque. |
+| [Stash Discovery](https://github.com/NewLouwa/StashDiscovery) | Vidéo | Recommandations personnalisées, scènes similaires et bilan de visionnage. |
+| [Giffy (RC)](https://github.com/NewLouwa/Giffy) | GIFs | Galerie de GIF et de WebM sans piste audio, sélection et diaporama. |
+| [Stash Audio](https://github.com/NewLouwa/StashAudio) | Audio | MP3 et MP4 sans vidéo, pochettes et interprètes. |
+| [Movies Toolkit](https://github.com/NewLouwa/stash-movies-toolkit) | Films | Identifier les films et rapprocher les scènes. |
+| [Storage Bar (ZIP)](../packages/storage-bar-0.5.0.zip) | Stockage | Consulter l’espace occupé par volume dans les paramètres et explorer les fichiers par catégorie. Python 3.9 ou supérieur. |
+| [Partial Duplicate Checker](https://github.com/NewLouwa/PartialDupChecker) | Vidéo | Comparer les extraits et doublons partiels. |
+| [Source Watermark Detector](https://github.com/NewLouwa/SourceWatermarkDetector) | OCR | Identifier les studios par filigrane. |
+| [Photo Review](https://github.com/NewLouwa/StashPhotoReview) | Photos | Trier les images et galeries (bêta). |
+| [MEGA Import](https://github.com/NewLouwa/Mega_Import_Plugin) | Import | Importer depuis MEGA. Installer les dépendances Python au préalable. |
+| [Hide Donate](https://github.com/NewLouwa/StashHideDonate) | UI | Masquer le lien de don. |
+| [Stash Ember](https://github.com/NewLouwa/StashEmber) | UI | Thème noir et orange, grille compacte et bannières de profils. Extensions facultatives. |
+| [Stash Custom Links](https://github.com/NewLouwa/StashCustomLinks) | UI | Ajouter des raccourcis de navigation. |
+
+[Voir la démonstration de Stash Discovery avec des données fictives](https://raw.githubusercontent.com/NewLouwa/StashDiscovery/v0.8.0/docs/wrapped-fr.gif)
+
+## Dépannage
+
+- **Source vide** — Vérifie l’accès à l’index et aux ZIP depuis le serveur ou le conteneur Stash.
+- **Installation manuelle existante** — Sauvegarde les réglages et les fichiers avant de migrer. Évite les doubles installations.
+- **Échec d’une tâche** — Consulte les journaux dans les paramètres et vérifie les dépendances ci-dessous. Retire les données privées avant tout partage.
 
 ## Prérequis
 
@@ -52,39 +91,11 @@ Installe les dépendances dans l’environnement qui exécute Stash.
 - **Partial Duplicate Checker** utilise FFmpeg, FFprobe, Python, `requests`, Pillow et NumPy dans le conteneur Stash. Le NumPy fourni cible uniquement Alpine x86-64 avec CPython 3.12. Avec Python 3.14, installez les bibliothèques compatibles dans votre image. La [purge planifiée](https://github.com/NewLouwa/PartialDupChecker/blob/main/fr/HELP.md#purge-planifiée) reste facultative. Avant de changer de source, sauvegarde la base et son registre `.trash`.
 - **BetterPlayer, Movies Toolkit et Photo Review** utilisent Python pour leurs fonctions serveur. Les services de métadonnées peuvent nécessiter leurs propres clés.
 
-## Catalogue
-
-| Plugin | Catégorie | Fonction |
-| --- | --- | --- |
-| [Better Tag](https://github.com/NewLouwa/BetterTag) | Vidéo | Filtrer les scènes par taille et date d’ajout. |
-| [BetterPlayer](../packages/multitrack-0.9.1.zip) | Vidéo | Choisir les pistes audio et les sous-titres, afficher les badges MKV et filtrer la bibliothèque. |
-| [Stash Discovery](https://github.com/NewLouwa/StashDiscovery) | Vidéo | Recommandations personnalisées, scènes similaires et bilan de visionnage. |
-| [Giffy](https://github.com/NewLouwa/Giffy) | GIFs | Galerie de GIF et de WebM sans piste audio, sélection et diaporama. |
-| [Stash Audio](https://github.com/NewLouwa/StashAudio) | Audio | MP3 et MP4 sans vidéo, pochettes et interprètes. |
-| [Movies Toolkit](https://github.com/NewLouwa/stash-movies-toolkit) | Films | Identifier les films et rapprocher les scènes. |
-| [Storage Bar](../packages/storage-bar-0.5.0.zip) | Stockage | Consulter l’espace occupé par volume dans les paramètres et explorer les fichiers par catégorie. Python 3.9 ou supérieur. |
-| [Partial Duplicate Checker](https://github.com/NewLouwa/PartialDupChecker) | Video | Comparer les extraits et doublons partiels. |
-| [Source Watermark Detector](https://github.com/NewLouwa/SourceWatermarkDetector) | OCR | Identifier les studios par filigrane. |
-| [Photo Review](https://github.com/NewLouwa/StashPhotoReview) | Photos | Trier les images et galeries (bêta). |
-| [MEGA Import](https://github.com/NewLouwa/Mega_Import_Plugin) | Import | Importer depuis MEGA. Installer les dépendances Python au préalable. |
-| [Hide Donate](https://github.com/NewLouwa/StashHideDonate) | UI | Masquer le lien de don. |
-| [Stash Ember](https://github.com/NewLouwa/StashEmber) | UI | Thème noir et orange, grille compacte et bannières de profils. Extensions facultatives. |
-| [Stash Custom Links](https://github.com/NewLouwa/StashCustomLinks) | UI | Ajouter des raccourcis de navigation. |
-
-<details>
-<summary>Voir le Wrapped animé de Stash Discovery</summary>
-
-Démonstration accélérée sur 24 scènes fictives dans un Stash Docker isolé.
-
-![Wrapped en français avec trois classements, temps de visionnage et évolution des goûts](https://raw.githubusercontent.com/NewLouwa/StashDiscovery/v0.8.0/docs/wrapped-fr.gif)
-
-</details>
-
-### Installation manuelle de secours
+## Installation manuelle de secours
 
 Dans [l’index](../index.yml), repère le champ `path` du plugin et télécharge le ZIP correspondant dans [packages](../packages). Vérifie son empreinte SHA-256, extrais le contenu dans un dossier dédié sous le répertoire des plugins de Stash puis clique sur **Recharger les plugins**. Les mises à jour de cette copie sont manuelles.
 
-### Option locale
+## Option locale
 
 1. Cloner le dépôt sur la machine qui exécute Stash. Lancer `python catalog.py serve` avec Python 3.10 ou supérieur. Le serveur écoute uniquement sur la boucle locale et ne sert que l’index et les paquets vérifiés. Le laisser actif pour l’installation et les mises à jour.
 2. Dans **Paramètres → Plugins → Plugins disponibles**, ajouter la source `http://127.0.0.1:18081/index.yml` avec un chemin local distinct, par exemple `newlouwa`.
