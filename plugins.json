@@ -88,12 +88,12 @@
     "version": "1.1.0"
   },
   "stash-ember": {
-    "date": "2026-12-21 17:50:06",
+    "date": "2026-12-21 20:08:42",
     "id": "stash-ember",
     "name": "Stash Ember",
-    "path": "packages/stash-ember-0.7.3.zip",
-    "sha256": "b3f6cfdcca0c2e8e0c41985986ac80216fa766e6898e4780b86fa94bddcb7880",
-    "version": "0.7.3"
+    "path": "packages/stash-ember-0.8.0.zip",
+    "sha256": "d12bb8a85fe323275077dd2d5e59ae8a04950f5ae82e5a21e08dbaa75a4a4761",
+    "version": "0.8.0"
   },
   "stash_custom_links": {
     "date": "2026-12-21 07:36:00",
