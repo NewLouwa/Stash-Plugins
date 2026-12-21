@@ -96,12 +96,12 @@
     "version": "0.4.0"
   },
   "stash_custom_links": {
-    "date": "2026-12-21 07:04:00",
+    "date": "2026-12-21 07:36:00",
     "id": "stash_custom_links",
     "name": "Stash Custom Links",
-    "path": "packages/stash_custom_links-1.1.1.zip",
-    "sha256": "5f377488577cec979a874f6708c3763660791d7bc0b8b3562ad2cca911efc498",
-    "version": "1.1.1"
+    "path": "packages/stash_custom_links-1.2.0.zip",
+    "sha256": "3568020b3749ceae9dca00458d8a12e4a8de46910cdbe3afd9bc7afcd34981bc",
+    "version": "1.2.0"
   },
   "storage-bar": {
     "date": "2026-12-21 06:48:19",
