@@ -63,6 +63,7 @@ Si tu souhaites essayer une préversion, coche **Giffy** seul. Il fonctionne san
 | [Movies Toolkit](https://github.com/NewLouwa/stash-movies-toolkit) | Films | Identifier les films et rapprocher les scènes. |
 | [Storage Bar (ZIP)](../packages/storage-bar-0.5.0.zip) | Stockage | Consulter l’espace occupé par volume dans les paramètres et explorer les fichiers par catégorie. Python 3.9 ou supérieur. |
 | [Partial Duplicate Checker](https://github.com/NewLouwa/PartialDupChecker) | Vidéo | Comparer les extraits et doublons partiels. |
+| [Reencode](https://github.com/NewLouwa/StashReencode) | Vidéo | Estimer les gains, comparer la qualité et créer des copies HEVC. |
 | [Source Watermark Detector](https://github.com/NewLouwa/SourceWatermarkDetector) | OCR | Identifier les studios par filigrane. |
 | [Photo Review](https://github.com/NewLouwa/StashPhotoReview) | Photos | Trier les images et galeries (bêta). |
 | [MEGA Import](https://github.com/NewLouwa/Mega_Import_Plugin) | Import | Importer depuis MEGA. Installer les dépendances Python au préalable. |
@@ -103,6 +104,7 @@ Installe les dépendances dans l’environnement qui exécute Stash.
 - **MEGA Import** utilise Python, `mega.py`, Requests et PyCryptodome. Suis le [guide du plugin](https://github.com/NewLouwa/Mega_Import_Plugin/blob/main/INSTALL.md) pour la compatibilité avec Tenacity.
 - **Source Watermark Detector** requiert Tesseract avec les langues utiles, Pillow, pytesseract et Requests.
 - **Partial Duplicate Checker** utilise FFmpeg, FFprobe, Python, `requests`, Pillow et NumPy dans le conteneur Stash. Le NumPy fourni cible uniquement Alpine x86-64 avec CPython 3.12. Avec Python 3.14, installez les bibliothèques compatibles dans votre image. La [purge planifiée](https://github.com/NewLouwa/PartialDupChecker/blob/main/fr/HELP.md#purge-planifiée) reste facultative. Avant de changer de source, sauvegarde la base et son registre `.trash`.
+- **Reencode** nécessite Python 3.10+, FFmpeg 8 avec libx265 et SSIM, et un dossier privé accessible en écriture hors bibliothèque.
 - **BetterPlayer, Movies Toolkit et Photo Review** utilisent Python pour leurs fonctions serveur. Les services de métadonnées peuvent nécessiter leurs propres clés.
 
 ## Installation manuelle de secours
