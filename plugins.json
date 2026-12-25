@@ -1,11 +1,11 @@
 {
   "BetterTag": {
-    "date": "2026-12-25 18:36:06",
+    "date": "2026-12-25 19:17:44",
     "id": "BetterTag",
     "name": "Better Tag",
-    "path": "packages/BetterTag-0.10.0.zip",
-    "sha256": "cf12daa69b3a134f1fa3f364ec517e4131e031d892cd6eeb27e598e9d6962504",
-    "version": "0.10.0"
+    "path": "packages/BetterTag-0.11.0.zip",
+    "sha256": "a9d52e47e48c89be3cbc211c58cb8460428b75826abb0a4609aa02beb3257a9f",
+    "version": "0.11.0"
   },
   "MoviesToolkit": {
     "date": "2026-12-22 14:43:44",
