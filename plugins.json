@@ -56,12 +56,12 @@
     "version": "0.9.3"
   },
   "partial_dup_checker": {
-    "date": "2026-12-21 11:38:43",
+    "date": "2026-12-30 11:10:51",
     "id": "partial_dup_checker",
     "name": "Partial Duplicate Checker",
-    "path": "packages/partial_dup_checker-0.21.0-20261221-113843.zip",
-    "sha256": "fd7e376689df7da0236b8854618c3d7acd8356d60af32603c6b8578381c6bfd7",
-    "version": "0.21.0-20261221-113843"
+    "path": "packages/partial_dup_checker-0.21.1-20261230-111051.zip",
+    "sha256": "c2c3cf9e56806348c98cef93abb59aeb10dcbf5fb3d8a48beda111b61f966ab4",
+    "version": "0.21.1-20261230-111051"
   },
   "photo_review": {
     "date": "2026-12-17 14:06:40",
