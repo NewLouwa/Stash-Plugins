@@ -8,12 +8,12 @@
     "version": "0.13.0"
   },
   "MoviesToolkit": {
-    "date": "2026-12-30 21:00:11",
+    "date": "2026-12-31 08:59:45",
     "id": "MoviesToolkit",
     "name": "Movies Toolkit",
-    "path": "packages/MoviesToolkit-3.0.1.zip",
-    "sha256": "a62d7fff4bfbf44eceaecad8197c99c8ba16a4fb8f95791719f0d1caec8eeeec",
-    "version": "3.0.1"
+    "path": "packages/MoviesToolkit-3.0.2.zip",
+    "sha256": "af6497df10b4430587498df2a8aacaab40ad420d2b063bae0555d48741e9bd2f",
+    "version": "3.0.2"
   },
   "StashHideDonate": {
     "date": "2026-12-21 16:52:54",
