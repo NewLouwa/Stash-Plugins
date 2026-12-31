@@ -61,7 +61,7 @@ If you want to try a release candidate, select **Giffy** alone. It requires no e
 | [Giffy (RC)](https://github.com/NewLouwa/Giffy) | GIFs | Browse GIFs and silent WebM clips, play slideshows and select items across pages. |
 | [Stash Audio](https://github.com/NewLouwa/StashAudio) | Audio | Browse audio-only MP3 and MP4 scenes and manage cover art and performers. |
 | [Movies Toolkit](https://github.com/NewLouwa/stash-movies-toolkit) | Films | Identify movies and match scenes. |
-| [Storage Bar (ZIP)](packages/storage-bar-0.5.0.zip) | Storage | See usage per volume in Settings and browse files by category. Requires Python 3.9 or later. |
+| [Storage Bar (ZIP)](packages/storage-bar-0.5.1.zip) | Storage | See usage per volume in Settings and browse files by category. Requires Python 3.9 or later. |
 | [Partial Duplicate Checker](https://github.com/NewLouwa/PartialDupChecker) | Video | Compare clips and partial duplicates. |
 | [Reencode](https://github.com/NewLouwa/StashReencode) | Video | Estimate savings, compare quality and create HEVC copies. |
 | [Performer Duplicates](https://github.com/NewLouwa/StashPerformerDuplicates) | Performers | Find performers entered twice and merge them after a full preview. Requires Stash 0.31 or later. |

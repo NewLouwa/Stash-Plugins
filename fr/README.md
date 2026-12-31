@@ -61,7 +61,7 @@ Si tu souhaites essayer une préversion, coche **Giffy** seul. Il fonctionne san
 | [Giffy (RC)](https://github.com/NewLouwa/Giffy) | GIFs | Galerie de GIF et de WebM sans piste audio, sélection et diaporama. |
 | [Stash Audio](https://github.com/NewLouwa/StashAudio) | Audio | MP3 et MP4 sans vidéo, pochettes et interprètes. |
 | [Movies Toolkit](https://github.com/NewLouwa/stash-movies-toolkit) | Films | Identifier les films et rapprocher les scènes. |
-| [Storage Bar (ZIP)](../packages/storage-bar-0.5.0.zip) | Stockage | Consulter l’espace occupé par volume dans les paramètres et explorer les fichiers par catégorie. Python 3.9 ou supérieur. |
+| [Storage Bar (ZIP)](../packages/storage-bar-0.5.1.zip) | Stockage | Consulter l’espace occupé par volume dans les paramètres et explorer les fichiers par catégorie. Python 3.9 ou supérieur. |
 | [Partial Duplicate Checker](https://github.com/NewLouwa/PartialDupChecker) | Vidéo | Comparer les extraits et doublons partiels. |
 | [Reencode](https://github.com/NewLouwa/StashReencode) | Vidéo | Estimer les gains, comparer la qualité et créer des copies HEVC. |
 | [Performer Duplicates](https://github.com/NewLouwa/StashPerformerDuplicates) | Performers | Trouver les performers en double et les fusionner après un aperçu complet. Stash 0.31 ou supérieur. |
