@@ -64,6 +64,7 @@ If you want to try a release candidate, select **Giffy** alone. It requires no e
 | [Storage Bar (ZIP)](packages/storage-bar-0.5.0.zip) | Storage | See usage per volume in Settings and browse files by category. Requires Python 3.9 or later. |
 | [Partial Duplicate Checker](https://github.com/NewLouwa/PartialDupChecker) | Video | Compare clips and partial duplicates. |
 | [Reencode](https://github.com/NewLouwa/StashReencode) | Video | Estimate savings, compare quality and create HEVC copies. |
+| [Performer Duplicates](https://github.com/NewLouwa/StashPerformerDuplicates) | Performers | Find performers entered twice and merge them after a full preview. Requires Stash 0.31 or later. |
 | [Source Watermark Detector](https://github.com/NewLouwa/SourceWatermarkDetector) | OCR | Identify studios from watermarks. |
 | [Photo Review](https://github.com/NewLouwa/StashPhotoReview) | Photos | Review images and galleries (beta). |
 | [MEGA Import](https://github.com/NewLouwa/Mega_Import_Plugin) | Import | Import files from MEGA. Install Python dependencies first. |

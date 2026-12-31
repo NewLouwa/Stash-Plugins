@@ -64,6 +64,7 @@ Si tu souhaites essayer une préversion, coche **Giffy** seul. Il fonctionne san
 | [Storage Bar (ZIP)](../packages/storage-bar-0.5.0.zip) | Stockage | Consulter l’espace occupé par volume dans les paramètres et explorer les fichiers par catégorie. Python 3.9 ou supérieur. |
 | [Partial Duplicate Checker](https://github.com/NewLouwa/PartialDupChecker) | Vidéo | Comparer les extraits et doublons partiels. |
 | [Reencode](https://github.com/NewLouwa/StashReencode) | Vidéo | Estimer les gains, comparer la qualité et créer des copies HEVC. |
+| [Performer Duplicates](https://github.com/NewLouwa/StashPerformerDuplicates) | Performers | Trouver les performers en double et les fusionner après un aperçu complet. Stash 0.31 ou supérieur. |
 | [Source Watermark Detector](https://github.com/NewLouwa/SourceWatermarkDetector) | OCR | Identifier les studios par filigrane. |
 | [Photo Review](https://github.com/NewLouwa/StashPhotoReview) | Photos | Trier les images et galeries (bêta). |
 | [MEGA Import](https://github.com/NewLouwa/Mega_Import_Plugin) | Import | Importer depuis MEGA. Installer les dépendances Python au préalable. |

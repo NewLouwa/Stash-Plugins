@@ -63,6 +63,14 @@
     "sha256": "7d9c871d2efe4e502793b049231000c907e65cb22c51b2a525061a4e65cf5860",
     "version": "0.21.4-20261230-203655"
   },
+  "performer-duplicates": {
+    "date": "2026-12-31 08:41:12",
+    "id": "performer-duplicates",
+    "name": "Performer Duplicates",
+    "path": "packages/performer-duplicates-0.1.0.zip",
+    "sha256": "58567def85d6a673cddb748d992837a5a74c5d8b169aa55c09547112684371a5",
+    "version": "0.1.0"
+  },
   "photo_review": {
     "date": "2026-12-17 14:06:40",
     "id": "photo_review",
