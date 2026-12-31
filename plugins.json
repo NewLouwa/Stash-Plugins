@@ -72,12 +72,12 @@
     "version": "2.0.0-beta.1"
   },
   "reencode": {
-    "date": "2026-12-30 07:43:22",
+    "date": "2026-12-31 07:35:47",
     "id": "reencode",
     "name": "Reencode",
-    "path": "packages/reencode-0.3.0.zip",
-    "sha256": "ddc6aa9c35ed2681e7ea2a9143a455725f1f95f232e40115c11d5fe841d28695",
-    "version": "0.3.0"
+    "path": "packages/reencode-0.4.0.zip",
+    "sha256": "342c7ffefa38f074dcacba3c998b1ab945ff55d91014b0e3eba8a01189337c85",
+    "version": "0.4.0"
   },
   "source_watermark_detector": {
     "date": "2026-07-12 15:20:16",
